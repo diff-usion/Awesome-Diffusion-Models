@@ -49,6 +49,7 @@ Please refer to [this page](https://diff-usion.github.io/Awesome-Diffusion-Model
 
 # Resources
 ## Introductory Posts
+- [Hugging Face Models Hub MCP](https://www.mcpstamp.com/free-servers/huggingface-models-hub-mcp/) - Open MCP server for searching diffusion models, checkpoints, and datasets on Hugging Face.
 
 **:fast_forward: DiffusionFastForward: 01-Diffusion-Theory** \
 *Mikolaj Czerkawski (@mikonvergence)* \
